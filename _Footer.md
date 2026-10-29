@@ -1,1 +1,1 @@
-Custom foote para mi wiki
+Custom footer para mi wiki
